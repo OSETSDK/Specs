@@ -142,7 +142,7 @@
       "name": "OSETCoreAd",
       "order": 4,
       "modified_at": "2026-10-27T13:24:30.288315+08:00",
-      "selected_version": "7.0.4.5",
+      "selected_version": "7.0.4.6",
       "versions": [
         {
           "version": "7.0.3.5",
@@ -254,6 +254,22 @@
             "AliyunLogProducer": []
           },
           "delivery_tag_sha": "9ebe3873d5fe1c354ab1369706d0600da292c4eb",
+          "publication_origin": "direct_delivery"
+        },
+        {
+          "version": "7.0.4.6",
+          "path": "OSETCoreAd/7.0.4.6/OSETCoreAd.podspec.json",
+          "origin_url": "https://raw.githubusercontent.com/OSETSDK/OSETCoreAd/7.0.4.6/OSETCoreAd.podspec.json",
+          "sha1": "b2fa81a392ebd64c2286b59064c2e0b1b6eeb29b",
+          "sha256": "42dba38b9777e759ec77e5dbefda5c99e1c7742543ec9268557341209c95016f",
+          "source": {
+            "git": "https://github.com/OSETSDK/OSETCoreAd.git",
+            "tag": "7.0.4.6"
+          },
+          "dependencies": {
+            "AliyunLogProducer": []
+          },
+          "delivery_tag_sha": "d6c633ed52b676d4aa553a7fe1355223007e01c2",
           "publication_origin": "direct_delivery"
         }
       ]
