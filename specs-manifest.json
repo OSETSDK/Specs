@@ -1221,7 +1221,7 @@
       "name": "AdSetQDBAdSDK",
       "order": 30,
       "modified_at": "2026-08-26T13:30:08.855238+08:00",
-      "selected_version": "7.9.4.37",
+      "selected_version": "8.1.0.1",
       "versions": [
         {
           "version": "7.9.4.37",
@@ -1236,6 +1236,20 @@
           "dependencies": {},
           "delivery_tag_sha": "5464b5ead5c853d58e28da339fcd6e1f5c181574",
           "tag_spec_matches_canonical": true
+        },
+        {
+          "version": "8.1.0.1",
+          "path": "AdSetQDBAdSDK/8.1.0.1/AdSetQDBAdSDK.podspec.json",
+          "origin_url": "https://raw.githubusercontent.com/OSETSDK/AdSetQDBAdSDK/8.1.0.1/AdSetQDBAdSDK.podspec.json",
+          "sha1": "9c50255eee31398c9df18f893987967b088cddf8",
+          "sha256": "647b1f5c1241cab957feba14badeb5f499b652e01b8253abeeae9ed7d8d0976a",
+          "source": {
+            "git": "https://github.com/OSETSDK/AdSetQDBAdSDK.git",
+            "tag": "8.1.0.1"
+          },
+          "dependencies": {},
+          "delivery_tag_sha": "49918b95f32be61fe51130c85b3acca83a6ca9db",
+          "publication_origin": "direct_delivery"
         }
       ]
     },
