@@ -1,0 +1,68 @@
+{
+  "name": "OSETSDK-YJB",
+  "version": "7.0.4.7",
+  "summary": "OSET iOS SDK",
+  "homepage": "https://github.com/OSETSDK/OSETSDK-YJB",
+  "license": {
+    "type": "MIT"
+  },
+  "authors": {
+    "shenshi": "yaohaofei@shenshiads.com"
+  },
+  "source": {
+    "git": "https://github.com/OSETSDK/OSETSDK-YJB.git",
+    "tag": "7.0.4.7"
+  },
+  "prepare_command": "set -eu\nprintf '%s  %s\\n' 'e7735c072a9591a89c10b94bbf62036d4889201b994e1fb276508a19d401bd7e' 'OSETSDK-YJB-7.0.4.7.zip' | shasum -a 256 -c -\nunzip -oq OSETSDK-YJB-7.0.4.7.zip",
+  "platforms": {
+    "ios": "12.0"
+  },
+  "vendored_frameworks": "OSETSDK-YJB/OSETSDK.xcframework",
+  "static_framework": true,
+  "resource_bundles": {
+    "OSETResources": [
+      "OSETSDK-YJB/OSETSDK.bundle",
+      "OSETSDK-YJB/PrivacyInfo.xcprivacy"
+    ]
+  },
+  "resources": [
+    "OSETSDK-YJB/AdSetQDLAdBundle.bundle",
+    "OSETSDK-YJB/AdSetQDLAdSDKPrivacy.bundle"
+  ],
+  "preserve_paths": "OSETSDK-YJB/ThirdPartyNotices/**/*",
+  "frameworks": [
+    "UIKit",
+    "CoreLocation",
+    "SystemConfiguration",
+    "CoreGraphics",
+    "CoreMotion",
+    "CoreTelephony",
+    "AdSupport",
+    "QuartzCore",
+    "WebKit",
+    "MessageUI",
+    "SafariServices",
+    "AVFoundation",
+    "EventKit",
+    "CoreMedia",
+    "StoreKit",
+    "Accelerate",
+    "CFNetwork",
+    "CoreFoundation",
+    "Foundation",
+    "ImageIO",
+    "JavaScriptCore",
+    "LocalAuthentication",
+    "MobileCoreServices",
+    "Security"
+  ],
+  "weak_frameworks": "DeviceCheck",
+  "libraries": [
+    "z",
+    "sqlite3",
+    "c++"
+  ],
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "-ObjC"
+  }
+}

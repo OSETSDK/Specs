@@ -2150,6 +2150,29 @@
           "publication_origin": "direct_delivery"
         }
       ]
+    },
+    {
+      "name": "OSETSDK-YJB",
+      "order": 58,
+      "modified_at": "2026-12-03T08:26:36.295170+00:00",
+      "selected_version": "7.0.4.7",
+      "publication_origin": "direct_delivery",
+      "versions": [
+        {
+          "version": "7.0.4.7",
+          "path": "OSETSDK-YJB/7.0.4.7/OSETSDK-YJB.podspec.json",
+          "origin_url": "https://raw.githubusercontent.com/OSETSDK/OSETSDK-YJB/7.0.4.7/OSETSDK-YJB.podspec.json",
+          "sha1": "faebbf2948f1c095794cbb2adf3115c91e143725",
+          "sha256": "d46614735201101985429b64cfe581b3886b9983b9180d876b48a2fd3af35a9f",
+          "source": {
+            "git": "https://github.com/OSETSDK/OSETSDK-YJB.git",
+            "tag": "7.0.4.7"
+          },
+          "dependencies": {},
+          "delivery_tag_sha": "a505d2d5732aeb21b6c613d56260344a895010e5",
+          "publication_origin": "direct_delivery"
+        }
+      ]
     }
   ]
 }
