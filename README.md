@@ -66,6 +66,12 @@ end
 
 公共源仍然必需：第三方依赖、旧 Pod 名称和部分固定历史依赖不全部包含在本仓库。例如 `OSETCoreSDK-E 6.6.9.8` 依赖公共源中的 `OSETGDTAdapter 1.0.1`，`OSETCoreToGMAdapter-BF 6.6.3.3` 使用原依赖名 `OSETCodeSDK-BF`。
 
+### AdSetQDIAdapter 升级
+
+`AdSetQDIAdapter 2.0.1.2` 精确依赖 `AdSetQDIAdSDK 6.5.91`。升级时将 Adapter 改为 `2.0.1.2`，再运行 `pod update AdSetQDIAdapter AdSetQDIAdSDK`。
+
+继续使用 `AdSetQDIAdapter 2.0.1.1` 的工程应同时锁定 `AdSetQDIAdSDK 6.5.75.3`，避免旧 Adapter 解析到新版 SDK。
+
 ## 首批迁移清单
 
 以下按迁移前本地仓库内受版本控制及未忽略文件的最近修改时间倒序排列，不使用顶层目录的修改时间。序号保留待确认项目的位置。时间使用 Asia/Shanghai；这个顺序是首次迁移清单，不代表后续 SDK 版本发布先后。下表为首批快照；后续最新收录版本以 specs-manifest.json 的 selected_version 为准。

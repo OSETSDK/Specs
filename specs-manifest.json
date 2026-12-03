@@ -1104,7 +1104,7 @@
       "name": "AdSetQDIAdapter",
       "order": 26,
       "modified_at": "2026-09-18T09:25:56.793564+08:00",
-      "selected_version": "2.0.1.1",
+      "selected_version": "2.0.1.2",
       "versions": [
         {
           "version": "2.0.1.0",
@@ -1138,6 +1138,27 @@
             "AdSetQDIAdSDK": []
           },
           "delivery_tag_sha": "2901b940a0aed61bba93aa7978679a3d68d50d46",
+          "publication_origin": "direct_delivery"
+        },
+        {
+          "version": "2.0.1.2",
+          "path": "AdSetQDIAdapter/2.0.1.2/AdSetQDIAdapter.podspec.json",
+          "origin_url": "https://raw.githubusercontent.com/OSETSDK/AdSetQDIAdapter/2.0.1.2/AdSetQDIAdapter.podspec.json",
+          "sha1": "d04b2537ded253b4d3103b6807011c7aca8532bc",
+          "sha256": "88dcd70f4ccfdfb473f67b69d2253cffcb80f87009e0b8c51d0d015d32d2773a",
+          "source": {
+            "git": "https://github.com/OSETSDK/AdSetQDIAdapter.git",
+            "tag": "2.0.1.2"
+          },
+          "dependencies": {
+            "OSETCoreAd": [
+              ">= 7.0.4.1"
+            ],
+            "AdSetQDIAdSDK": [
+              "= 6.5.91"
+            ]
+          },
+          "delivery_tag_sha": "470d6bfd78d67fcff65ab5b4606141a9e5bd4ff1",
           "publication_origin": "direct_delivery"
         }
       ]
@@ -1319,7 +1340,7 @@
       "name": "AdSetQDIAdSDK",
       "order": 32,
       "modified_at": "2026-08-06T17:06:12.391927+08:00",
-      "selected_version": "6.5.75.3",
+      "selected_version": "6.5.91",
       "versions": [
         {
           "version": "6.5.75.3",
@@ -1334,6 +1355,20 @@
           "dependencies": {},
           "delivery_tag_sha": "f897adfacfdaa8ec416a24ad77fd8d151339adae",
           "tag_spec_matches_canonical": true
+        },
+        {
+          "version": "6.5.91",
+          "path": "AdSetQDIAdSDK/6.5.91/AdSetQDIAdSDK.podspec.json",
+          "origin_url": "https://raw.githubusercontent.com/OSETSDK/AdSetQDIAdSDK/6.5.91/AdSetQDIAdSDK.podspec.json",
+          "sha1": "0622e4bab12b2275423bf3a2e59cf27e85f35ce7",
+          "sha256": "82fbdfc058ddc768c090ac12fb122525e916368d2a766d2e4653e90474413144",
+          "source": {
+            "git": "https://github.com/OSETSDK/AdSetQDIAdSDK.git",
+            "tag": "6.5.91"
+          },
+          "dependencies": {},
+          "delivery_tag_sha": "4841ff075a1ce399016ea35b922a370e734d35dd",
+          "publication_origin": "direct_delivery"
         }
       ]
     },
