@@ -1146,7 +1146,7 @@
       "name": "AdSetQDBAdapter",
       "order": 27,
       "modified_at": "2026-09-17T15:42:53.332364+08:00",
-      "selected_version": "2.0.1.1",
+      "selected_version": "2.0.2.0",
       "versions": [
         {
           "version": "2.0.1.0",
@@ -1182,6 +1182,27 @@
             ]
           },
           "delivery_tag_sha": "9df1b77a0364e07bc3d2818b090c17c912b4e081",
+          "publication_origin": "direct_delivery"
+        },
+        {
+          "version": "2.0.2.0",
+          "path": "AdSetQDBAdapter/2.0.2.0/AdSetQDBAdapter.podspec.json",
+          "origin_url": "https://raw.githubusercontent.com/OSETSDK/AdSetQDBAdapter/2.0.2.0/AdSetQDBAdapter.podspec.json",
+          "sha1": "33702d9e950366b46be987dd6717c5610d19c190",
+          "sha256": "d1b7a5c47f584c6c805ec1bb77c295d9b012c9a04893c6e584277e7f0e9c4491",
+          "source": {
+            "git": "https://github.com/OSETSDK/AdSetQDBAdapter.git",
+            "tag": "2.0.2.0"
+          },
+          "dependencies": {
+            "OSETCoreAd": [
+              ">= 7.0.4.1"
+            ],
+            "AdSetQDBAdSDK": [
+              "= 8.1.0.1"
+            ]
+          },
+          "delivery_tag_sha": "b14e57a7db5c14a46352ca2a669fdcb9a2118432",
           "publication_origin": "direct_delivery"
         }
       ]
