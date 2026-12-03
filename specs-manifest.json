@@ -2173,6 +2173,62 @@
           "publication_origin": "direct_delivery"
         }
       ]
+    },
+    {
+      "name": "OSETCoreToBidAdapter-YJB",
+      "order": 59,
+      "modified_at": "2026-12-03T08:41:20.952978+00:00",
+      "selected_version": "7.0.3.2",
+      "publication_origin": "direct_delivery",
+      "versions": [
+        {
+          "version": "7.0.3.2",
+          "path": "OSETCoreToBidAdapter-YJB/7.0.3.2/OSETCoreToBidAdapter-YJB.podspec.json",
+          "origin_url": "https://raw.githubusercontent.com/OSETSDK/OSETCoreToBidAdapter-YJB/7.0.3.2/OSETCoreToBidAdapter-YJB.podspec.json",
+          "sha1": "73f3adc1c0002a0d179a6393776e89e9ed64b1ce",
+          "sha256": "fcffd82e4b0240e75abaa799fb3dbf584233b94a2763532e01d09e50c6fd1d85",
+          "source": {
+            "git": "https://github.com/OSETSDK/OSETCoreToBidAdapter-YJB.git",
+            "tag": "7.0.3.2"
+          },
+          "dependencies": {
+            "OSETSDK-YJB": [],
+            "ToBid-iOS": [
+              ">5.0.0"
+            ]
+          },
+          "delivery_tag_sha": "dacfe76465ab6e412f821489d67fce76b95651f0",
+          "publication_origin": "direct_delivery"
+        }
+      ]
+    },
+    {
+      "name": "OSETCoreToTakuAdapter-YJB",
+      "order": 60,
+      "modified_at": "2026-12-03T08:45:09.341414+00:00",
+      "selected_version": "7.0.3.2",
+      "publication_origin": "direct_delivery",
+      "versions": [
+        {
+          "version": "7.0.3.2",
+          "path": "OSETCoreToTakuAdapter-YJB/7.0.3.2/OSETCoreToTakuAdapter-YJB.podspec.json",
+          "origin_url": "https://raw.githubusercontent.com/OSETSDK/OSETCoreToTakuAdapter-YJB/7.0.3.2/OSETCoreToTakuAdapter-YJB.podspec.json",
+          "sha1": "d28f0743c7d42a054e29087f4279802950c2de81",
+          "sha256": "f8592c1255ae807629868a2dc37979026933c9e0edfa1110aaf77ee25aff37ff",
+          "source": {
+            "git": "https://github.com/OSETSDK/OSETCoreToTakuAdapter-YJB.git",
+            "tag": "7.0.3.2"
+          },
+          "dependencies": {
+            "OSETSDK-YJB": [],
+            "AnyThinkiOS": [
+              ">=6.5.31"
+            ]
+          },
+          "delivery_tag_sha": "117a202e54e18cf3d70739587f617be5cad3f249",
+          "publication_origin": "direct_delivery"
+        }
+      ]
     }
   ]
 }

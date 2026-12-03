@@ -1,0 +1,41 @@
+{
+  "name": "OSETCoreToTakuAdapter-YJB",
+  "module_name": "OSETCoreToTakuAdapter",
+  "version": "7.0.3.2",
+  "summary": "AdSet广告对接Taku适配器",
+  "description": "OSETSDK 是一个专业的广告聚合SDK，提供高效的广告展示和收益优化功能。",
+  "homepage": "https://github.com/OSETSDK/OSETCoreToTakuAdapter-YJB",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "shenshi": "yaohaofei@shenshiads.com"
+  },
+  "platforms": {
+    "ios": "12.0"
+  },
+  "static_framework": true,
+  "source": {
+    "git": "https://github.com/OSETSDK/OSETCoreToTakuAdapter-YJB.git",
+    "tag": "7.0.3.2"
+  },
+  "prepare_command": "set -eu\nprintf '%s  %s\\n' 'caeccd35089e3caad04fc66fc652250099f085b078ee71aa142dd28bf5e6e59c' 'OSETCoreToTakuAdapter-YJB-7.0.3.2-source.zip' | shasum -a 256 -c -\nunzip -oq 'OSETCoreToTakuAdapter-YJB-7.0.3.2-source.zip'",
+  "source_files": "OSETCoreToTakuAdapter/**/*.{h,m}",
+  "frameworks": [
+    "Foundation",
+    "UIKit",
+    "AdSupport",
+    "CoreTelephony",
+    "StoreKit",
+    "SystemConfiguration"
+  ],
+  "swift_versions": "5.0",
+  "dependencies": {
+    "OSETSDK-YJB": [],
+    "AnyThinkiOS": [
+      ">=6.5.31"
+    ]
+  },
+  "swift_version": "5.0"
+}
