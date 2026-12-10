@@ -1,6 +1,6 @@
 # OSET Specs 验证记录
 
-当前 M 渠道组合的 arm64 模拟器限制已通过 OSET 兼容规格 `AliyunLogProducer 4.3.3.1` 修复，见文末验收记录。下方 `4.3.3` 的失败记录保留为历史基线。
+下述依赖组合的 arm64 模拟器限制已通过 OSET 兼容规格 `AliyunLogProducer 4.3.3.1` 修复，见文末验收记录。下方 `4.3.3` 的失败记录保留为历史基线。
 
 验证日期为 2026 年 11 月 5 日。首批仅收录 48 个 Pod 各自官方源最新已发布版本，不迁入更早版本，不首次发布尚未确认的本地候选。所有 Podspec 均来自 CocoaPods 官方 Specs 的原始 JSON，原始字节保持不变。
 
@@ -67,7 +67,7 @@ python3 -m unittest discover -s .github/scripts -p 'test_*.py'
 
 完整依赖解析工具为 `.github/scripts/validate_resolution.rb`，使用 CocoaPods 1.16.2。运行前把 CP_HOME_DIR、CP_CACHE_DIR、CP_REPOS_DIR 和 TMPDIR 指向工作区外专用临时目录，并把报告输出到 Specs 仓库之外；工具会拒绝常规全局 CocoaPods 目录，并按清单顺序验证各 Pod 的 selected_version；后续追加版本时仍可保留已发布目录。它不执行 SDK 下载、构建或发布。
 
-## 2026-11-06 直接发布 M SDK
+## 2026-11-06 直接发布 AdSetQDMAdSDK
 
 新增 `AdSetQDMAdSDK 1.4.16` 的直接交付规格。原有 48 份官方来源 JSON 保持原始字节，新增规格与公开交付 tag 中的 JSON 原字节一致。
 
@@ -82,11 +82,11 @@ python3 -m unittest discover -s .github/scripts -p 'test_*.py'
 | 原厂资源 | 三种配置均保留框架内 `Assets.car` 与 `PrivacyInfo.xcprivacy` |
 | 直接交付登记工具 | 57 项回归通过；[工具提交的云端验证](https://github.com/OSETSDK/Specs/actions/runs/42155174362)通过 |
 
-SDK 是动态 XCFramework，原包内容未改动。以上构建禁用签名，没有运行广告初始化、真实广告、奖励或点击流程；远端 tag 安装完整性与本地路径构建分别记录，不等同于广告功能验收。M Adapter 及其 Core 依赖在各自版本完成登记和联验后单独记录。
+SDK 是动态 XCFramework，原包内容未改动。以上构建禁用签名，没有运行广告初始化、真实广告、奖励或点击流程；远端 tag 安装完整性与本地路径构建分别记录，不等同于广告功能验收。AdSetQDMAdapter 及其 Core 依赖在各自版本完成登记和联验后单独记录。
 
-## 2026-11-06 Core 7.0.4.0 与 M Adapter 2.0.0.0
+## 2026-11-06 Core 7.0.4.0 与 AdSetQDMAdapter 2.0.0.0
 
-本轮完成后共收录 50 个 Pod、51 份规格。新增 Core `7.0.4.0`、M SDK `1.4.16`、M Adapter `2.0.0.0` 均保留公开交付 tag 中 JSON 的原始字节；原首批 48 份规格与已经登记的 M SDK 均通过不可变基线检查。Core `7.0.3.5` 继续保留。
+本轮完成后共收录 50 个 Pod、51 份规格。新增 Core `7.0.4.0`、AdSetQDMAdSDK `1.4.16`、AdSetQDMAdapter `2.0.0.0` 均保留公开交付 tag 中 JSON 的原始字节；原首批 48 份规格与已经登记的 AdSetQDMAdSDK 均通过不可变基线检查。Core `7.0.3.5` 继续保留。
 
 | Pod | 版本 | 交付 tag commit | 规格 SHA1 / CocoaPods checksum |
 |---|---|---|---|
@@ -94,11 +94,11 @@ SDK 是动态 XCFramework，原包内容未改动。以上构建禁用签名，�
 | `AdSetQDMAdSDK` | `1.4.16` | `f4fbcac79e18a0ec3c80b3085adf732051807d7a` | `50d025e53282a40af9d9c1be8178dea0a8f453a3` |
 | `AdSetQDMAdapter` | `2.0.0.0` | `ada672524eea30c468ddda1fc89cdef678aa5fc1` | `f5db0a76b77fa5f6ef185ae0db0ad411b222d938` |
 
-Core 使用当前源码快照，包含既有 SKT、环境机制、`jili` 配置类型容错与新增 `tuiyi` 注册。Release 真机 arm64、模拟器 arm64/x86_64 归档与打包验证通过；没有包含渠道 Adapter 或 Aliyun Producer 实现，继续使用外置 `AliyunLogProducer` 依赖。最终 36 份公开头与已发布 `7.0.3.5` 原字节相同，未把 Release 二进制没有实现的 Debug 环境切换声明放入交付头。独立 Release `jili` 配置类型检查 138/138 通过。
+Core 使用当前源码快照，包含既有 SKT、环境机制和 `jili` 配置类型容错。Release 真机 arm64、模拟器 arm64/x86_64 归档与打包验证通过；没有包含独立 Adapter 或 Aliyun Producer 实现，继续使用外置 `AliyunLogProducer` 依赖。最终 36 份公开头与已发布 `7.0.3.5` 原字节相同，未把 Release 二进制没有实现的 Debug 环境切换声明放入交付头。独立 Release `jili` 配置类型检查 138/138 通过。
 
-维护工具 57/57 回归通过。三个新版本在全新隔离 CocoaPods 目录中逐根依赖解析 3/3 通过，51 份输入规格在解析前后未变；Core、M SDK 和 M Adapter 均从 OSET Specs 解析，Aliyun `4.3.3` 来自公共 CDN。
+维护工具 57/57 回归通过。三个新版本在全新隔离 CocoaPods 目录中逐根依赖解析 3/3 通过，51 份输入规格在解析前后未变；Core、AdSetQDMAdSDK 和 AdSetQDMAdapter 均从 OSET Specs 解析，Aliyun `4.3.3` 来自公共 CDN。
 
-发布前，本地路径组合消费者先验证了新 Core、M Adapter、M SDK 与实际外置 Aliyun `4.3.3` 的真机 arm64、模拟器 x86_64 链接。发布后，又在另一套全新 CP_HOME/CP_CACHE/TMPDIR 中，从真实公开 `https://github.com/OSETSDK/Specs.git` 安装，根声明只有 M Adapter `2.0.0.0` 与 Core `7.0.4.0`。完整锁文件见 [M 渠道消费者锁文件](.github/fixtures/m-2.0.0.0-Podfile.lock)。
+发布前，本地路径组合消费者先验证了新 Core、AdSetQDMAdapter、AdSetQDMAdSDK 与实际外置 Aliyun `4.3.3` 的真机 arm64、模拟器 x86_64 链接。发布后，又在另一套全新 CP_HOME/CP_CACHE/TMPDIR 中，从真实公开 `https://github.com/OSETSDK/Specs.git` 安装，根声明只有 AdSetQDMAdapter `2.0.0.0` 与 Core `7.0.4.0`。完整锁文件见 [AdSetQDMAdapter 2.0.0.0 消费者锁文件](.github/fixtures/m-2.0.0.0-Podfile.lock)。
 
 | 最终真实远端消费者检查 | 结果 |
 |---|---|
@@ -106,22 +106,22 @@ Core 使用当前源码快照，包含既有 SKT、环境机制、`jili` 配置�
 | 锁文件、下载缓存规格、索引规格 checksum | 三个 OSET Pod 全部相同；Podfile.lock 与 Manifest.lock 一致 |
 | 下载后的 vendored 文件 | Core 105、Adapter 9、SDK 71，共 185 个文件与预检输入逐 SHA256 相同；SDK 同时与原厂 ZIP 一致 |
 | `-ObjC` | 由 Podspec 自然传递；最终工程和构建命令没有手工补充该参数 |
-| generic iOS device arm64 | BUILD SUCCEEDED；6 个 M Adapter 类及 Core 类符号保留 |
-| generic iOS Simulator x86_64 | BUILD SUCCEEDED；6 个 M Adapter 类及 Core 类符号保留 |
-| 动态 SDK 集成 | 两种成功配置均确认 M SDK 的 `@rpath`、正确薄架构、`Assets.car` 和 `PrivacyInfo.xcprivacy` 原始 SHA256 |
+| generic iOS device arm64 | BUILD SUCCEEDED；6 个 AdSetQDMAdapter 类及 Core 类符号保留 |
+| generic iOS Simulator x86_64 | BUILD SUCCEEDED；6 个 AdSetQDMAdapter 类及 Core 类符号保留 |
+| 动态 SDK 集成 | 两种成功配置均确认 AdSetQDMAdSDK 的 `@rpath`、正确薄架构、`Assets.car` 和 `PrivacyInfo.xcprivacy` 原始 SHA256 |
 | generic iOS Simulator arm64 | 未通过；Aliyun `4.3.3` 官方配置排除该架构，见下方限制 |
 
-最终 arm64 模拟器失败与首批代表性消费者相同：Aliyun `4.3.3` 官方规格在 Pod 和宿主配置中排除 `arm64 i386`，导致 `ARCHS` 为空，CocoaPods Embed 脚本报 `ARCHS[@]: unbound variable`。没有覆盖第三方规格或排除配置。Core、M Adapter 的 arm64 模拟器切片各自编译通过，M SDK 的 arm64 模拟器切片已在 SDK-only iOS 14.0 工程通过；这些结果不替代完整依赖链的 arm64 模拟器验收。
+最终 arm64 模拟器失败与首批代表性消费者相同：Aliyun `4.3.3` 官方规格在 Pod 和宿主配置中排除 `arm64 i386`，导致 `ARCHS` 为空，CocoaPods Embed 脚本报 `ARCHS[@]: unbound variable`。没有覆盖第三方规格或排除配置。Core、AdSetQDMAdapter 的 arm64 模拟器切片各自编译通过，AdSetQDMAdSDK 的 arm64 模拟器切片已在 SDK-only iOS 14.0 工程通过；这些结果不替代完整依赖链的 arm64 模拟器验收。
 
 所有 App 构建均禁用签名，没有运行 SDK 初始化、真实广告、奖励、点击、关闭或生产后端请求。M 本轮开放初始化、开屏、插屏、激励视频和 Native 模板；NativeData、Banner、独立 FullscreenVideo、Draw 未开放。L/N 只有交付仓占位说明，没有发布 Podspec。
 
 ## 2026-11-06 Aliyun arm64 模拟器兼容修订
 
-本次仅在 OSET Specs 新增官方 `AliyunLogProducer 4.3.3` 原始规格与 OSET 维护的 `4.3.3.1` 兼容修订。仓库现有 51 个 Pod、53 份规格，先前发布的 51 份规格逐字节不变；Core、M Adapter 和 M SDK 的版本、交付 tag 与文件均未更改。
+本次仅在 OSET Specs 新增官方 `AliyunLogProducer 4.3.3` 原始规格与 OSET 维护的 `4.3.3.1` 兼容修订。仓库现有 51 个 Pod、53 份规格，先前发布的 51 份规格逐字节不变；Core、AdSetQDMAdapter 和 AdSetQDMAdSDK 的版本、交付 tag 与文件均未更改。
 
 兼容版本使用同一上游 `4.3.3` tag（commit `9f12d40a8bda23d0775963401e29d6a2954c7e51`）。原规格 SHA1 为 `889e71ee9e0fd0e49c03097dd806196549f8a873`，兼容规格 SHA1 为 `5a16cfb287cd555d5bab91fad5bb0204c7414cea`。只有版本号及两项模拟器架构排除值变化：`arm64 i386` 改为 `i386`，不改上游源码、下载地址、许可、系统版本、源文件和资源配置。
 
-`register_aliyun_compat_spec.py --check` 离线核对固定基底双哈希、精确派生字节及 manifest 中的 upstream/transform 来源记录，CI 同样执行。全部 72 项工具测试通过，三个根 Pod（Aliyun、Core、M Adapter）独立解析均选择 OSET Specs 的 `4.3.3.1`。CocoaPods lint 的规格版本与上游 tag 不同提示为此兼容修订的预期警告；没有更改上游 tag 来消除提示。
+`register_aliyun_compat_spec.py --check` 离线核对固定基底双哈希、精确派生字节及 manifest 中的 upstream/transform 来源记录，CI 同样执行。全部 72 项工具测试通过，三个根 Pod（Aliyun、Core、AdSetQDMAdapter）独立解析均选择 OSET Specs 的 `4.3.3.1`。CocoaPods lint 的规格版本与上游 tag 不同提示为此兼容修订的预期警告；没有更改上游 tag 来消除提示。
 
 | 全新真实远端消费者验证 | 结果 |
 |---|---|
@@ -131,7 +131,7 @@ Core 使用当前源码快照，包含既有 SKT、环境机制、`jili` 配置�
 | Simulator x86_64，iOS 12.0 | BUILD SUCCEEDED |
 | Simulator arm64，iOS 14.0 | BUILD SUCCEEDED；Aliyun 实际编译 18 个上游 C 和 10 个上游 ObjC 源文件，另有 CocoaPods 生成的 version.c / dummy.m，产物为 arm64 / iOS Simulator |
 | 不使用 `use_frameworks!` 的默认静态 Pods 集成 | 全新真实远端工程 arm64 Simulator 构建通过；Aliyun 为 arm64 静态库，M 动态 SDK 与资源正常嵌入，无手工架构、链接或 post_install 覆盖 |
-| 链接与嵌入 | 自然继承 `-ObjC`，无手工链接或排除架构覆盖；6 个 M Adapter 类与 Core 类符号保留；动态 M SDK 及 Assets/privacy 原始哈希正确 |
+| 链接与嵌入 | 自然继承 `-ObjC`，无手工链接或排除架构覆盖；6 个 AdSetQDMAdapter 类与 Core 类符号保留；动态 AdSetQDMAdSDK 及 Assets/privacy 原始哈希正确 |
 | 已有锁文件的实际定向更新 | `pod update AliyunLogProducer` 仅把 `4.3.3` 改为 `4.3.3.1`；另外三个 Pod 的版本和 checksum、根依赖、原 Podfile checksum 均保持不变 |
 
 已保存 [兼容修订真实消费者锁文件](.github/fixtures/m-2.0.0.0-aliyun-4.3.3.1-Podfile.lock)。另有 26 个隔离 CocoaPods resolver 场景、70 条断言通过，覆盖原 Trunk 锁 `4.3.3` / `3.1.17`、显式来源及局部更新。普通 install 保留已锁版本；启用兼容修订时正常定向更新 Aliyun，无需删除锁文件、全量更新或添加架构 post_install。

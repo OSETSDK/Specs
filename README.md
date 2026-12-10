@@ -14,15 +14,15 @@ OSET SDK 的统一 CocoaPods 规格索引。SDK 源码、二进制和资源继�
 | 2026-11-06 | `OSETCoreAd` | `7.0.4.0` | [OSETCoreAd](https://github.com/OSETSDK/OSETCoreAd/tree/7.0.4.0) |
 | 2026-11-06 | `AdSetQDMAdapter` | `2.0.0.0` | [AdSetQDMAdapter](https://github.com/OSETSDK/AdSetQDMAdapter/tree/2.0.0.0) |
 
-M 渠道 SDK 是动态 XCFramework；OSET 聚合接入使用 `AdSetQDMAdapter 2.0.0.0`，传递依赖 `AdSetQDMAdSDK = 1.4.16` 与已包含 M 渠道注册的 `OSETCoreAd >= 7.0.4.0`。该 Core 使用当前源码快照，包含既有 SKT、环境机制及配置类型容错，继续外置依赖 `AliyunLogProducer`。单独安装渠道 SDK 不代表已完成 OSET 渠道接入。当前收录版本以 `specs-manifest.json` 为准。
+这组历史版本使用动态 XCFramework。`AdSetQDMAdapter 2.0.0.0` 依赖 `AdSetQDMAdSDK = 1.4.16` 和 `OSETCoreAd >= 7.0.4.0`。接入 OSET 聚合时使用 `AdSetQDMAdapter`。当前收录版本以 [规格清单](specs-manifest.json) 为准。
 
 ## Apple Silicon 模拟器支持
 
 `AliyunLogProducer 4.3.3.1` 是 **OSET 维护的兼容规格修订**，使用上游 `4.3.3` tag 的同一套源码，不代表阿里云发布了新的 SDK。与官方 `4.3.3` 规格相比，只有版本号和两处 `EXCLUDED_ARCHS[sdk=iphonesimulator*]` 的值变化：由 `arm64 i386` 改为 `i386`。下载地址、源码、许可、系统版本和其他配置保持一致。
 
-本仓库同时保留 [官方 4.3.3 原始规格](AliyunLogProducer/4.3.3/AliyunLogProducer.podspec.json) 与 [4.3.3.1 兼容修订](AliyunLogProducer/4.3.3.1/AliyunLogProducer.podspec.json)。原规格不覆盖，Core、M Adapter 和 M SDK 的已发布 tag 与规格均不更改。兼容修订的来源、原始基底双哈希和限定变换记录在清单中；它是派生规格，不冒充上游原始 JSON。
+本仓库同时保留 [官方 4.3.3 原始规格](AliyunLogProducer/4.3.3/AliyunLogProducer.podspec.json) 与 [4.3.3.1 兼容修订](AliyunLogProducer/4.3.3.1/AliyunLogProducer.podspec.json)。原规格不覆盖，Core、AdSetQDMAdapter 和 AdSetQDMAdSDK 的已发布 tag 与规格均不更改。兼容修订的来源、原始基底双哈希和限定变换记录在清单中；它是派生规格，不冒充上游原始 JSON。
 
-M 渠道接入示例：
+以下示例使用历史版本验证模拟器兼容规格。
 
 ```ruby
 source 'https://github.com/OSETSDK/Specs.git'
@@ -37,7 +37,7 @@ target 'YourApp' do
 end
 ```
 
-支持开屏、插屏、激励视频和 Native 模板；NativeData、Banner、独立 FullscreenVideo、Draw 不开放。新建 L/N 交付仓库仅预留说明，没有发布占位规格。
+支持开屏、插屏、激励视频和 Native 模板；NativeData、Banner、独立 FullscreenVideo、Draw 不开放。
 
 新工程执行 `pod install --repo-update`。已有工程保留锁文件，将 Aliyun 定向更新到兼容修订：
 
@@ -45,7 +45,7 @@ end
 pod update AliyunLogProducer
 ```
 
-普通 `pod install` 会保留原锁定的 Aliyun 版本；修改版本要求后应执行上述定向更新，无需删除锁文件或更新其他 SDK。仅更新 Aliyun 时，Core `7.0.4.0`、M Adapter `2.0.0.0`、M SDK `1.4.16` 保持原版本。
+普通 `pod install` 会保留原锁定的 Aliyun 版本；修改版本要求后应执行上述定向更新，无需删除锁文件或更新其他 SDK。仅更新 Aliyun 时，Core `7.0.4.0`、AdSetQDMAdapter `2.0.0.0`、AdSetQDMAdSDK `1.4.16` 保持原版本。
 
 ## 客户接入
 
