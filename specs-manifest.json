@@ -597,7 +597,7 @@
       "name": "AdSetQDAAdSDK",
       "order": 9,
       "modified_at": "2026-10-21T11:57:19.914815+08:00",
-      "selected_version": "3.0.22",
+      "selected_version": "3.0.32",
       "versions": [
         {
           "version": "3.0.22",
@@ -612,6 +612,20 @@
           "dependencies": {},
           "delivery_tag_sha": "cf56275782019ac905c924abed6d1ec7084f234a",
           "tag_spec_matches_canonical": true
+        },
+        {
+          "version": "3.0.32",
+          "path": "AdSetQDAAdSDK/3.0.32/AdSetQDAAdSDK.podspec.json",
+          "origin_url": "https://raw.githubusercontent.com/OSETSDK/AdSetQDAAdSDK/3.0.32/AdSetQDAAdSDK.podspec.json",
+          "sha1": "db7873a93b549e67e8c27332a015ebc5ec25826a",
+          "sha256": "67bfab236327d3e522863d933ded5fa7b1071f704094d0abbc4f8bceaef892c6",
+          "source": {
+            "git": "https://github.com/OSETSDK/AdSetQDAAdSDK.git",
+            "tag": "3.0.32"
+          },
+          "dependencies": {},
+          "delivery_tag_sha": "8418f1bce10cf57a92f03c4957ef5e62b6f67ba1",
+          "publication_origin": "direct_delivery"
         }
       ]
     },

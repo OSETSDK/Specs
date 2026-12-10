@@ -1,0 +1,33 @@
+{
+  "name": "AdSetQDAAdSDK",
+  "version": "3.0.32",
+  "summary": "iOS 广告 SDK",
+  "homepage": "https://github.com/OSETSDK/AdSetQDAAdSDK",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "shenshi": "yaohaofei@shenshiads.com"
+  },
+  "platforms": {
+    "ios": "12.0"
+  },
+  "source": {
+    "git": "https://github.com/OSETSDK/AdSetQDAAdSDK.git",
+    "tag": "3.0.32"
+  },
+  "vendored_frameworks": "AdSetQDAAdSDK.xcframework",
+  "frameworks": [
+    "Foundation",
+    "UIKit"
+  ],
+  "resources": "AdSetQDAAdSDK.bundle",
+  "resource_bundles": {
+    "AdSetQDAAdSDKPrivacy": [
+      "AdSetQDAAdSDK.xcframework/ios-arm64/AdSetQDAAdSDK.framework/PrivacyInfo.xcprivacy"
+    ]
+  },
+  "swift_versions": "5.0",
+  "swift_version": "5.0"
+}
