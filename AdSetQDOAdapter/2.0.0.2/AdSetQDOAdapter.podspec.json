@@ -1,0 +1,37 @@
+{
+  "name": "AdSetQDOAdapter",
+  "version": "2.0.0.2",
+  "summary": "iOS 适配器",
+  "homepage": "https://github.com/OSETSDK/AdSetQDOAdapter",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "shenshi": "yaohaofei@shenshiads.com"
+  },
+  "source": {
+    "git": "https://github.com/OSETSDK/AdSetQDOAdapter.git",
+    "tag": "2.0.0.2"
+  },
+  "platforms": {
+    "ios": "12.0"
+  },
+  "prepare_command": "set -eu\nprintf '%s  %s\\n' 'c7285c8088f2d510eb730142bc0d1f23e2ea33b966149e1a97a883777852641b' 'AdSetQDOAdapter-2.0.0.0-xcframework.zip' | shasum -a 256 -c -\nunzip -oq 'AdSetQDOAdapter-2.0.0.0-xcframework.zip'",
+  "vendored_frameworks": "AdSetQDOAdapter.xcframework",
+  "frameworks": [
+    "Foundation",
+    "UIKit"
+  ],
+  "dependencies": {
+    "OSETCoreAd": [
+      ">= 7.0.4.8"
+    ],
+    "AdSetQDOAdSDK/AdSetQDO": [
+      "= 3.9.5"
+    ]
+  },
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "-ObjC"
+  }
+}
