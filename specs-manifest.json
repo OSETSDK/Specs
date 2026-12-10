@@ -2229,6 +2229,29 @@
           "publication_origin": "direct_delivery"
         }
       ]
+    },
+    {
+      "name": "AdSetQDOAdSDK",
+      "order": 61,
+      "modified_at": "2026-12-10T01:55:39.857862+00:00",
+      "selected_version": "3.9.4",
+      "publication_origin": "direct_delivery",
+      "versions": [
+        {
+          "version": "3.9.4",
+          "path": "AdSetQDOAdSDK/3.9.4/AdSetQDOAdSDK.podspec.json",
+          "origin_url": "https://raw.githubusercontent.com/OSETSDK/AdSetQDOAdSDK/3.9.4/AdSetQDOAdSDK.podspec.json",
+          "sha1": "ccdada983891b0b54e5fb7ad8f9099c4b39a3442",
+          "sha256": "c0969975b020be5b0b2794e79946c97d54bbb202e91db70361f4dd94d7e863c9",
+          "source": {
+            "git": "https://github.com/OSETSDK/AdSetQDOAdSDK.git",
+            "tag": "3.9.4"
+          },
+          "dependencies": {},
+          "delivery_tag_sha": "51d0ab22f8de09a157bd966961a4c30a0f7632b8",
+          "publication_origin": "direct_delivery"
+        }
+      ]
     }
   ]
 }

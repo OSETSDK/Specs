@@ -1,0 +1,43 @@
+{
+  "name": "AdSetQDOAdSDK",
+  "version": "3.9.4",
+  "summary": "iOS 广告 SDK",
+  "homepage": "https://github.com/OSETSDK/AdSetQDOAdSDK",
+  "license": {
+    "type": "MIT"
+  },
+  "authors": {
+    "shilin.liu": "shilin.liu@domob.cn"
+  },
+  "source": {
+    "git": "https://github.com/OSETSDK/AdSetQDOAdSDK.git",
+    "tag": "3.9.4"
+  },
+  "platforms": {
+    "ios": "10.0"
+  },
+  "static_framework": true,
+  "requires_arc": true,
+  "prepare_command": "set -eu\n    printf '%s  %s\n' '5f6de189ac6c43e0a04950aeb9c79c350261b22594a3fda6a1c88a8180c00b56' 'AdSetQDOAdSDK-3.9.4.zip' | shasum -a 256 -c -\n    unzip -oq 'AdSetQDOAdSDK-3.9.4.zip'",
+  "subspecs": [
+    {
+      "name": "AdSetQDO",
+      "frameworks": [
+        "AdSupport",
+        "AppTrackingTransparency",
+        "CoreLocation",
+        "CoreMotion",
+        "CoreTelephony",
+        "WebKit",
+        "AVFoundation",
+        "SystemConfiguration"
+      ],
+      "vendored_frameworks": "AdSetQDOAdSDK/Classes/AdSetQDOAdSDK.xcframework",
+      "resource_bundles": {
+        "AdSetQDOAdSDK_Bundle": [
+          "AdSetQDOAdSDK/Classes/AdSetQDOAdSDK_Bundle.bundle/**/*"
+        ]
+      }
+    }
+  ]
+}
