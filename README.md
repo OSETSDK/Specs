@@ -66,13 +66,21 @@ end
 
 公共源仍然必需：第三方依赖、旧 Pod 名称和部分固定历史依赖不全部包含在本仓库。例如 `OSETCoreSDK-E 6.6.9.8` 依赖公共源中的 `OSETGDTAdapter 1.0.1`，`OSETCoreToGMAdapter-BF 6.6.3.3` 使用原依赖名 `OSETCodeSDK-BF`。
 
-### AdSetQDNAdSDK 5.0.1 通过 HTTPS 安装
+### AdSetQDNAdapter 2.0.0.4 通过 HTTPS 安装
 
-本源的 [AdSetQDNAdSDK 5.0.1](AdSetQDNAdSDK/5.0.1/AdSetQDNAdSDK.podspec.json) 仅将 [Trunk 规格](https://trunk.cocoapods.org/api/v1/pods/AdSetQDNAdSDK/specs/5.0.1) 的 `source.git` 从 SSH 改为 HTTPS，仍使用同一仓库的 `5.0.1` 标签。通过 `AdSetQDNAdapter` 接入时，无需额外声明 SDK 或配置 GitHub SSH 密钥。
+[AdSetQDNAdapter 2.0.0.4](AdSetQDNAdapter/2.0.0.4/AdSetQDNAdapter.podspec.json) 精确依赖 [AdSetQDNAdSDK 5.0.2](AdSetQDNAdSDK/5.0.2/AdSetQDNAdSDK.podspec.json)。`5.0.2` 是 OSET 分发版本，通过 HTTPS 下载上游 `5.0.1` 标签的原始 XCFramework。安装日志中出现 `--branch 5.0.1` 属于正常情况。
 
-按上例将 OSET Specs 放在公共源之前。首次安装执行 `pod install --repo-update`。如果 `Podfile.lock` 已将 `AdSetQDNAdSDK` 锁在公共源，保留锁文件，执行 `pod update AdSetQDNAdSDK`。
+项目已包含 OSET Specs 和公共源、版本约束允许升级时，无需调整两者顺序或额外声明 SDK。保留 `Podfile.lock`，按现有记录选择命令。
 
-两个源同时收录该版本时，CocoaPods 可能提示 `Found multiple specifications`。安装后检查 `Podfile.lock` 中的 `SPEC REPOS`，确认 `AdSetQDNAdSDK` 位于 OSET Specs 下。
+| 当前项目 | 操作 |
+| --- | --- |
+| 首次安装，或锁文件的 `PODS` 中尚无这两个 Pod | `pod install --repo-update` |
+| 锁文件已包含旧版 Adapter 和 SDK | `pod update AdSetQDNAdapter AdSetQDNAdSDK` |
+| Podfile 固定了旧版本或指定其他来源 | 先调整对应约束，允许使用上述新版本，再按锁文件选择命令 |
+
+若出现 `Pod is not installed and cannot be updated`，不要对锁文件中缺少的 Pod 执行定向更新。安装后检查 `Podfile.lock` 的 `PODS` 和 `SPEC REPOS`，确认两个新版本均来自 OSET Specs。
+
+历史版本仍可使用。本源的 [5.0.1 兼容规格](AdSetQDNAdSDK/5.0.1/AdSetQDNAdSDK.podspec.json) 使用 HTTPS，[Trunk 同版本](https://trunk.cocoapods.org/api/v1/pods/AdSetQDNAdSDK/specs/5.0.1) 使用 SSH。
 
 ### AdSetQDIAdapter 升级
 
