@@ -2879,7 +2879,7 @@
       "name": "AdSetQDNAdapter",
       "order": 57,
       "modified_at": "2026-11-27T08:11:17.848656+00:00",
-      "selected_version": "2.0.0.3",
+      "selected_version": "2.0.0.4",
       "publication_origin": "direct_delivery",
       "versions": [
         {
@@ -2964,6 +2964,27 @@
             ]
           },
           "delivery_tag_sha": "5a4c0e5dc22e147432282e4f5f40fa89b2ab4091",
+          "publication_origin": "direct_delivery"
+        },
+        {
+          "version": "2.0.0.4",
+          "path": "AdSetQDNAdapter/2.0.0.4/AdSetQDNAdapter.podspec.json",
+          "origin_url": "https://raw.githubusercontent.com/OSETSDK/AdSetQDNAdapter/2.0.0.4/AdSetQDNAdapter.podspec.json",
+          "sha1": "f67aaff6f052bc7a702994dd14e73a69d7b4594f",
+          "sha256": "10d2fd562a19657fad6ccb88d1ebeb2f88b53046f38f98255208965239c2ad7b",
+          "source": {
+            "git": "https://github.com/OSETSDK/AdSetQDNAdapter.git",
+            "tag": "2.0.0.4"
+          },
+          "dependencies": {
+            "OSETCoreAd": [
+              ">= 7.0.4.3"
+            ],
+            "AdSetQDNAdSDK": [
+              "= 5.0.2"
+            ]
+          },
+          "delivery_tag_sha": "1e98118b9186e85f89a125e4abe0ddc1443c25d3",
           "publication_origin": "direct_delivery"
         }
       ]
@@ -3195,7 +3216,7 @@
       "name": "AdSetQDNAdSDK",
       "order": 63,
       "modified_at": "2026-12-16T02:19:06.449389+00:00",
-      "selected_version": "5.0.1",
+      "selected_version": "5.0.2",
       "publication_origin": "oset_compatibility",
       "versions": [
         {
@@ -3230,6 +3251,63 @@
                 ],
                 "from": "git@github.com:bayescom/AdSetQDNAdSDK-for-iOS.git",
                 "to": "https://github.com/bayescom/AdSetQDNAdSDK-for-iOS.git"
+              }
+            ]
+          }
+        },
+        {
+          "version": "5.0.2",
+          "path": "AdSetQDNAdSDK/5.0.2/AdSetQDNAdSDK.podspec.json",
+          "origin_url": "https://raw.githubusercontent.com/CocoaPods/Specs/master/Specs/8/b/5/AdSetQDNAdSDK/5.0.1/AdSetQDNAdSDK.podspec.json",
+          "origin_url_role": "upstream_base_spec",
+          "publication_origin": "oset_compatibility",
+          "sha1": "d15f928805d6d08fc1c18299659b6dff1d907fa8",
+          "sha256": "be13cf426f56396773b5c99de6d7ed343c4b1d828c3067b305de5f341d008901",
+          "source": {
+            "git": "https://github.com/bayescom/AdSetQDNAdSDK-for-iOS.git",
+            "tag": "5.0.1"
+          },
+          "dependencies": {},
+          "upstream": {
+            "name": "AdSetQDNAdSDK",
+            "version": "5.0.1",
+            "origin_url": "https://raw.githubusercontent.com/CocoaPods/Specs/master/Specs/8/b/5/AdSetQDNAdSDK/5.0.1/AdSetQDNAdSDK.podspec.json",
+            "sha1": "df173bd1c36e5e24f25da6e3497a5588e3865c00",
+            "sha256": "66d2a6aecf6db0de99b90a3c3c215b85dd4cb0ab67cfc80bdc1eede5c60553af",
+            "source_tag_sha": "84d0c07ea3f72b0335086919d057854f915d9d7d",
+            "source_commit_sha": "a718f7c9e3a4ee1ffc50b60ed88aa832f90a1ec6"
+          },
+          "transform": {
+            "id": "adsetqdnadsdk-5.0.2-https-v1",
+            "changes": [
+              {
+                "path": [
+                  "source",
+                  "git"
+                ],
+                "from": "git@github.com:bayescom/AdSetQDNAdSDK-for-iOS.git",
+                "to": "https://github.com/bayescom/AdSetQDNAdSDK-for-iOS.git"
+              },
+              {
+                "path": [
+                  "version"
+                ],
+                "from": "5.0.1",
+                "to": "5.0.2"
+              },
+              {
+                "path": [
+                  "summary"
+                ],
+                "from": "A short description of AdSetQDNAdSDK",
+                "to": "iOS 广告 SDK"
+              },
+              {
+                "path": [
+                  "description"
+                ],
+                "from": "TODO: Add long description of the pod here.",
+                "to": "AdSetQDNAdSDK 的 OSET 分发修订。通过 HTTPS 下载上游 5.0.1 标签对应的 XCFramework。"
               }
             ]
           }
