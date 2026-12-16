@@ -66,6 +66,14 @@ end
 
 公共源仍然必需：第三方依赖、旧 Pod 名称和部分固定历史依赖不全部包含在本仓库。例如 `OSETCoreSDK-E 6.6.9.8` 依赖公共源中的 `OSETGDTAdapter 1.0.1`，`OSETCoreToGMAdapter-BF 6.6.3.3` 使用原依赖名 `OSETCodeSDK-BF`。
 
+### AdSetQDNAdSDK 5.0.1 通过 HTTPS 安装
+
+本源的 [AdSetQDNAdSDK 5.0.1](AdSetQDNAdSDK/5.0.1/AdSetQDNAdSDK.podspec.json) 仅将 [Trunk 规格](https://trunk.cocoapods.org/api/v1/pods/AdSetQDNAdSDK/specs/5.0.1) 的 `source.git` 从 SSH 改为 HTTPS，仍使用同一仓库的 `5.0.1` 标签。通过 `AdSetQDNAdapter` 接入时，无需额外声明 SDK 或配置 GitHub SSH 密钥。
+
+按上例将 OSET Specs 放在公共源之前。首次安装执行 `pod install --repo-update`。如果 `Podfile.lock` 已将 `AdSetQDNAdSDK` 锁在公共源，保留锁文件，执行 `pod update AdSetQDNAdSDK`。
+
+两个源同时收录该版本时，CocoaPods 可能提示 `Found multiple specifications`。安装后检查 `Podfile.lock` 中的 `SPEC REPOS`，确认 `AdSetQDNAdSDK` 位于 OSET Specs 下。
+
 ### AdSetQDIAdapter 升级
 
 `AdSetQDIAdapter 2.0.1.2` 精确依赖 `AdSetQDIAdSDK 6.5.91`。升级时将 Adapter 改为 `2.0.1.2`，再运行 `pod update AdSetQDIAdapter AdSetQDIAdSDK`。

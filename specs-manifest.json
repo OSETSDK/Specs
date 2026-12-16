@@ -3190,6 +3190,51 @@
           "publication_origin": "direct_delivery"
         }
       ]
+    },
+    {
+      "name": "AdSetQDNAdSDK",
+      "order": 63,
+      "modified_at": "2026-12-16T02:19:06.449389+00:00",
+      "selected_version": "5.0.1",
+      "publication_origin": "oset_compatibility",
+      "versions": [
+        {
+          "version": "5.0.1",
+          "path": "AdSetQDNAdSDK/5.0.1/AdSetQDNAdSDK.podspec.json",
+          "origin_url": "https://raw.githubusercontent.com/CocoaPods/Specs/master/Specs/8/b/5/AdSetQDNAdSDK/5.0.1/AdSetQDNAdSDK.podspec.json",
+          "origin_url_role": "upstream_base_spec",
+          "publication_origin": "oset_compatibility",
+          "sha1": "c9b58eec3fe248efda6d1fc25245527d9b25fea7",
+          "sha256": "5d7980c233fe7a61a96d84d10c274b5e4366f412161150e0d3aadc3b3a236e28",
+          "source": {
+            "git": "https://github.com/bayescom/AdSetQDNAdSDK-for-iOS.git",
+            "tag": "5.0.1"
+          },
+          "dependencies": {},
+          "upstream": {
+            "name": "AdSetQDNAdSDK",
+            "version": "5.0.1",
+            "origin_url": "https://raw.githubusercontent.com/CocoaPods/Specs/master/Specs/8/b/5/AdSetQDNAdSDK/5.0.1/AdSetQDNAdSDK.podspec.json",
+            "sha1": "df173bd1c36e5e24f25da6e3497a5588e3865c00",
+            "sha256": "66d2a6aecf6db0de99b90a3c3c215b85dd4cb0ab67cfc80bdc1eede5c60553af",
+            "source_tag_sha": "84d0c07ea3f72b0335086919d057854f915d9d7d",
+            "source_commit_sha": "a718f7c9e3a4ee1ffc50b60ed88aa832f90a1ec6"
+          },
+          "transform": {
+            "id": "adsetqdnadsdk-5.0.1-https-v1",
+            "changes": [
+              {
+                "path": [
+                  "source",
+                  "git"
+                ],
+                "from": "git@github.com:bayescom/AdSetQDNAdSDK-for-iOS.git",
+                "to": "https://github.com/bayescom/AdSetQDNAdSDK-for-iOS.git"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }
