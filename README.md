@@ -82,6 +82,17 @@ end
 
 历史版本仍可使用。本源的 [5.0.1 兼容规格](AdSetQDNAdSDK/5.0.1/AdSetQDNAdSDK.podspec.json) 使用 HTTPS，[Trunk 同版本](https://trunk.cocoapods.org/api/v1/pods/AdSetQDNAdSDK/specs/5.0.1) 使用 SSH。
 
+### Taku 和 TopOn 自渲染升级
+
+最低系统版本为 iOS 12。根据项目所用的聚合平台选择一个适配器，两者都依赖 `OSETCoreAd >= 7.0.3.2`。同一 target 只安装其中一个。
+
+| 聚合平台 | Podfile 配置 | 平台依赖 |
+| --- | --- | --- |
+| Taku | `pod 'OSETCoreToTakuAdapter', '7.0.3.4'` | `AnyThinkiOS >= 6.5.31` |
+| TopOn | `pod 'OSETCoreToTopOnAdapter', '7.0.3.4'` | `TPNiOS >= 6.5.31` |
+
+从 Taku `6.6.1.1` 升级时，适配器不再自动引入 `OSETCoreSDK` 组合包。如果项目需要继续使用 A、C 渠道，请在 Podfile 中显式保留 `pod 'OSETCoreSDK'`，或分别声明所需渠道的适配器。升级后核对 `Podfile.lock` 中的渠道依赖。
+
 ### AdSetQDIAdapter 升级
 
 `AdSetQDIAdapter 2.0.1.2` 精确依赖 `AdSetQDIAdSDK 6.5.91`。升级时将 Adapter 改为 `2.0.1.2`，再运行 `pod update AdSetQDIAdapter AdSetQDIAdSDK`。

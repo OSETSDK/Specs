@@ -797,7 +797,7 @@
       "name": "OSETCoreToTopOnAdapter",
       "order": 14,
       "modified_at": "2026-10-19T15:05:36.213643+08:00",
-      "selected_version": "7.0.3.3",
+      "selected_version": "7.0.3.4",
       "versions": [
         {
           "version": "7.0.3.3",
@@ -819,6 +819,27 @@
           },
           "delivery_tag_sha": "394f661ee4f8fca1f2f571f11b357c9d5acef4a6",
           "tag_spec_matches_canonical": true
+        },
+        {
+          "version": "7.0.3.4",
+          "path": "OSETCoreToTopOnAdapter/7.0.3.4/OSETCoreToTopOnAdapter.podspec.json",
+          "origin_url": "https://raw.githubusercontent.com/OSETSDK/OSETCoreToTopOnAdapter/7.0.3.4/OSETCoreToTopOnAdapter.podspec.json",
+          "sha1": "1f23e92bddb1df5848c67b1d2230bdb06f2ce1d4",
+          "sha256": "038f77f11cf20e80b5a712a55f5512cd0d8bff1b286f7fca764729208826dbc1",
+          "source": {
+            "git": "https://github.com/OSETSDK/OSETCoreToTopOnAdapter.git",
+            "tag": "7.0.3.4"
+          },
+          "dependencies": {
+            "OSETCoreAd": [
+              ">=7.0.3.2"
+            ],
+            "TPNiOS": [
+              ">=6.5.31"
+            ]
+          },
+          "delivery_tag_sha": "d36626ebc82a94363594c66641fa8425a1b10987",
+          "publication_origin": "direct_delivery"
         }
       ]
     },
@@ -826,7 +847,7 @@
       "name": "OSETCoreToTakuAdapter",
       "order": 15,
       "modified_at": "2026-10-19T14:35:13.304988+08:00",
-      "selected_version": "6.6.1.1",
+      "selected_version": "7.0.3.4",
       "versions": [
         {
           "version": "6.6.1.1",
@@ -848,6 +869,27 @@
           },
           "delivery_tag_sha": "495b9ce0e0ee66309f5f18e3f2698d81bc127240",
           "tag_spec_matches_canonical": true
+        },
+        {
+          "version": "7.0.3.4",
+          "path": "OSETCoreToTakuAdapter/7.0.3.4/OSETCoreToTakuAdapter.podspec.json",
+          "origin_url": "https://raw.githubusercontent.com/OSETSDK/OSETCoreToTakuAdapter/7.0.3.4/OSETCoreToTakuAdapter.podspec.json",
+          "sha1": "05d86b1854524eee8ad500029ec50048e4009bd7",
+          "sha256": "b0a4e13a975e01b54767f02505f266374fa514dd11b363b9f203b31b10788313",
+          "source": {
+            "git": "https://github.com/OSETSDK/OSETCoreToTakuAdapter.git",
+            "tag": "7.0.3.4"
+          },
+          "dependencies": {
+            "OSETCoreAd": [
+              ">=7.0.3.2"
+            ],
+            "AnyThinkiOS": [
+              ">=6.5.31"
+            ]
+          },
+          "delivery_tag_sha": "bb861b9a6d75cd63d8207cd8466459c48d2db304",
+          "publication_origin": "direct_delivery"
         }
       ]
     },
