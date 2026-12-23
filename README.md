@@ -96,6 +96,7 @@ end
 | `pod 'OSETCoreToBidAdapter', '7.0.3.3'` | `ToBid-iOS` | `OSETCoreAd` |
 | `pod 'OSETCoreToBidBetaAdapter', '7.0.3.3'` | `ToBid-iOS-Beta` | `OSETCoreAd` |
 | `pod 'OSETCoreToBidRCAdapter', '7.0.3.3'` | `ToBid-iOS-RC` | `OSETCoreAd` |
+| `pod 'OSETCoreToBidAdapter-YJB', '7.0.3.3'` | `ToBid-iOS` | `OSETSDK-YJB` |
 
 ### Taku 和 TopOn 自渲染升级
 

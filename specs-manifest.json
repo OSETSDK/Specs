@@ -3137,7 +3137,7 @@
       "name": "OSETCoreToBidAdapter-YJB",
       "order": 59,
       "modified_at": "2026-12-03T08:41:20.952978+00:00",
-      "selected_version": "7.0.3.2",
+      "selected_version": "7.0.3.3",
       "publication_origin": "direct_delivery",
       "versions": [
         {
@@ -3157,6 +3157,25 @@
             ]
           },
           "delivery_tag_sha": "dacfe76465ab6e412f821489d67fce76b95651f0",
+          "publication_origin": "direct_delivery"
+        },
+        {
+          "version": "7.0.3.3",
+          "path": "OSETCoreToBidAdapter-YJB/7.0.3.3/OSETCoreToBidAdapter-YJB.podspec.json",
+          "origin_url": "https://raw.githubusercontent.com/OSETSDK/OSETCoreToBidAdapter-YJB/7.0.3.3/OSETCoreToBidAdapter-YJB.podspec.json",
+          "sha1": "896e9aa9196bb19108b8a8a6679929bb38ca1c3a",
+          "sha256": "d95178e718545fbd9fe15d690328197c486b1b3e5551dcbad56b38c7307a77ca",
+          "source": {
+            "git": "https://github.com/OSETSDK/OSETCoreToBidAdapter-YJB.git",
+            "tag": "7.0.3.3"
+          },
+          "dependencies": {
+            "OSETSDK-YJB": [],
+            "ToBid-iOS": [
+              ">5.0.0"
+            ]
+          },
+          "delivery_tag_sha": "01178f509c151d8642e4a530fe5ee8d223630dd0",
           "publication_origin": "direct_delivery"
         }
       ]
