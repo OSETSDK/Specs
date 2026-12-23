@@ -6,7 +6,7 @@
       "name": "OSETCoreSDK-BF",
       "order": 1,
       "modified_at": "2026-11-04T10:14:41.303734+08:00",
-      "selected_version": "7.0.4.2",
+      "selected_version": "7.0.4.9",
       "versions": [
         {
           "version": "7.0.3.3",
@@ -78,6 +78,32 @@
             ]
           },
           "delivery_tag_sha": "da420ffaacedd16536d91614a3477a4ae447839f",
+          "publication_origin": "direct_delivery"
+        },
+        {
+          "version": "7.0.4.9",
+          "path": "OSETCoreSDK-BF/7.0.4.9/OSETCoreSDK-BF.podspec.json",
+          "origin_url": "https://raw.githubusercontent.com/OSETSDK/OSETCoreSDK-BF/7.0.4.9/OSETCoreSDK-BF.podspec.json",
+          "sha1": "fa333af5c16e0770dc7131c17a9886502c9c014e",
+          "sha256": "7768688b6f97a74bc824d027d420fa28375c9bd061d7946ac6f8a0798764f77d",
+          "source": {
+            "git": "https://github.com/OSETSDK/OSETCoreSDK-BF.git",
+            "tag": "7.0.4.9"
+          },
+          "dependencies": {
+            "OSETCoreAd": [
+              ">= 7.0.4.9"
+            ],
+            "Ads-CN/BUAdSDK": [],
+            "Ads-CN/CSJMediation": [],
+            "AdSetQDBAdapter": [
+              ">= 2.0.2.2"
+            ],
+            "AdSetQDFAdapter": [
+              ">= 2.0.1.8"
+            ]
+          },
+          "delivery_tag_sha": "f34d87089455d91673406666adf28753ca005db0",
           "publication_origin": "direct_delivery"
         }
       ]

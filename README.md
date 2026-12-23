@@ -55,10 +55,13 @@ pod update AliyunLogProducer
 source 'https://github.com/OSETSDK/Specs.git'
 source 'https://cdn.cocoapods.org/'
 
+platform :ios, '13.0'
 target 'YourApp' do
-  pod 'OSETCoreSDK-BF', '7.0.3.3'
+  pod 'OSETCoreSDK-BF', '7.0.4.9'
 end
 ```
+
+示例中的 7.0.4.9 最低支持 iOS 13，升级前请核对应用的部署目标。
 
 新工程执行 `pod install --repo-update`。已有工程保留并检查 `Podfile.lock`；版本升级使用定向 `pod update`，并核对整个依赖链的变化。全局源顺序、版本约束和锁文件共同影响解析，安装后检查 `SPEC REPOS`。主示例统一使用顶部 sources；在 CocoaPods 1.16.2 中，如果所有顶层 Pod 都显式绑定 `:source`，Analyzer 可能仅保留这些显式来源，导致公共间接依赖无法查找，因此不要仅为单个 BF 顶层声明添加 `:source`。
 
