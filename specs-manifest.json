@@ -746,7 +746,7 @@
       "name": "OSETCoreToBidRCAdapter",
       "order": 11,
       "modified_at": "2026-10-20T09:22:26.212064+08:00",
-      "selected_version": "7.0.3.2",
+      "selected_version": "7.0.3.3",
       "versions": [
         {
           "version": "7.0.3.2",
@@ -764,6 +764,23 @@
           },
           "delivery_tag_sha": "a19fda049f03ebee9eac7d1d7a24e6ca23e57897",
           "tag_spec_matches_canonical": true
+        },
+        {
+          "version": "7.0.3.3",
+          "path": "OSETCoreToBidRCAdapter/7.0.3.3/OSETCoreToBidRCAdapter.podspec.json",
+          "origin_url": "https://raw.githubusercontent.com/OSETSDK/OSETCoreToBidRCAdapter/7.0.3.3/OSETCoreToBidRCAdapter.podspec.json",
+          "sha1": "370b4ea3e6308351230e742457bbef3b37935c9c",
+          "sha256": "50e3ff98b16f25069d10783ce6a3338ff152281914f61610576fe72d2f11d3a0",
+          "source": {
+            "git": "https://github.com/OSETSDK/OSETCoreToBidRCAdapter.git",
+            "tag": "7.0.3.3"
+          },
+          "dependencies": {
+            "OSETCoreAd": [],
+            "ToBid-iOS-RC": []
+          },
+          "delivery_tag_sha": "974e029905d7661b92e6d18ec9daf3bb0c32dc7d",
+          "publication_origin": "direct_delivery"
         }
       ]
     },
@@ -771,7 +788,7 @@
       "name": "OSETCoreToBidBetaAdapter",
       "order": 12,
       "modified_at": "2026-10-20T09:22:14.417036+08:00",
-      "selected_version": "7.0.3.2",
+      "selected_version": "7.0.3.3",
       "versions": [
         {
           "version": "7.0.3.2",
@@ -789,6 +806,23 @@
           },
           "delivery_tag_sha": "1ae91ffd8a635abd53dd043e6bf318ece0e93e45",
           "tag_spec_matches_canonical": true
+        },
+        {
+          "version": "7.0.3.3",
+          "path": "OSETCoreToBidBetaAdapter/7.0.3.3/OSETCoreToBidBetaAdapter.podspec.json",
+          "origin_url": "https://raw.githubusercontent.com/OSETSDK/OSETCoreToBidBetaAdapter/7.0.3.3/OSETCoreToBidBetaAdapter.podspec.json",
+          "sha1": "fa909eae8e46e2e4db0de3942a0535f091716b37",
+          "sha256": "e446d33374df11d0d7ef76f20399d2c96e25c91b66064944f0e40d371639a8ad",
+          "source": {
+            "git": "https://github.com/OSETSDK/OSETCoreToBidBetaAdapter.git",
+            "tag": "7.0.3.3"
+          },
+          "dependencies": {
+            "OSETCoreAd": [],
+            "ToBid-iOS-Beta": []
+          },
+          "delivery_tag_sha": "b42864eeea791c8f11d03428110dc88364d80210",
+          "publication_origin": "direct_delivery"
         }
       ]
     },
@@ -796,7 +830,7 @@
       "name": "OSETCoreToBidAdapter",
       "order": 13,
       "modified_at": "2026-10-20T09:22:04.024355+08:00",
-      "selected_version": "7.0.3.2",
+      "selected_version": "7.0.3.3",
       "versions": [
         {
           "version": "7.0.3.2",
@@ -816,6 +850,25 @@
           },
           "delivery_tag_sha": "5261b52acc065a494f3ca4e044df22431e500b29",
           "tag_spec_matches_canonical": true
+        },
+        {
+          "version": "7.0.3.3",
+          "path": "OSETCoreToBidAdapter/7.0.3.3/OSETCoreToBidAdapter.podspec.json",
+          "origin_url": "https://raw.githubusercontent.com/OSETSDK/OSETCoreToBidAdapter/7.0.3.3/OSETCoreToBidAdapter.podspec.json",
+          "sha1": "f63a4d945f114ad297aa34b800712db68c092e14",
+          "sha256": "f9c9883b3e828ee7b23dd704ac1bcbdd42714b6e36d5930bf2b51c327cb91528",
+          "source": {
+            "git": "https://github.com/OSETSDK/OSETCoreToBidAdapter.git",
+            "tag": "7.0.3.3"
+          },
+          "dependencies": {
+            "OSETCoreAd": [],
+            "ToBid-iOS": [
+              ">5.0.0"
+            ]
+          },
+          "delivery_tag_sha": "14a14c22f24350f9e0c952c73cd38c4f929a6e3d",
+          "publication_origin": "direct_delivery"
         }
       ]
     },

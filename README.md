@@ -85,6 +85,18 @@ end
 
 历史版本仍可使用。本源的 [5.0.1 兼容规格](AdSetQDNAdSDK/5.0.1/AdSetQDNAdSDK.podspec.json) 使用 HTTPS，[Trunk 同版本](https://trunk.cocoapods.org/api/v1/pods/AdSetQDNAdSDK/specs/5.0.1) 使用 SSH。
 
+### ToBid 个性化广告开关
+
+从 `7.0.3.3` 起，适配器在初始化前和隐私配置更新时，将个性化广告开关同步到 OSET 客户端。使用服务端隐私配置时，最终状态仍由服务端决定。
+
+最低支持 iOS 12。按项目已接入的 SDK 选择一行，同一 target 只安装一个适配器。
+
+| Podfile 配置 | 平台 SDK | OSET 依赖 |
+| --- | --- | --- |
+| `pod 'OSETCoreToBidAdapter', '7.0.3.3'` | `ToBid-iOS` | `OSETCoreAd` |
+| `pod 'OSETCoreToBidBetaAdapter', '7.0.3.3'` | `ToBid-iOS-Beta` | `OSETCoreAd` |
+| `pod 'OSETCoreToBidRCAdapter', '7.0.3.3'` | `ToBid-iOS-RC` | `OSETCoreAd` |
+
 ### Taku 和 TopOn 自渲染升级
 
 最低系统版本为 iOS 12。根据项目所用的聚合平台选择一个适配器，两者都依赖 `OSETCoreAd >= 7.0.3.2`。同一 target 只安装其中一个。
